@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Freak Detector — Real-Time Gesture-Controlled Meme Player
 
 Freak Detector is a real-time computer-vision system that detects facial + hand gestures and instantly plays a meme (GIF / video / image) based on your reaction.
@@ -165,3 +166,6 @@ Have Fun Freaking Out!
 This project reacts to your emotions in real-time —
 let the memes fly 
 
+=======
+# Freak-Detector-meme-
+>>>>>>> afd2265a444434a19562ea938638da53b7646e25
